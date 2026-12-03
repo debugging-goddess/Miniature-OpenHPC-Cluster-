@@ -81,4 +81,4 @@ The current system has 2 head nodes and 3 compute nodes (30 cores). The design s
 
 Built and validated (52/52 acceptance checks). Monitoring and billing are written and tested, but not yet installed on the live cluster.
 
-Full details, including build and operations instructions, are in `Research_HPC_Cluster_Documentation.md`.
+
